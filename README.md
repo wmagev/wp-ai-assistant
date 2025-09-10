@@ -52,6 +52,3 @@ Special thanks to the following:
 - [openai-php](https://github.com/openai-php) A PHP package used for integrating OpenAI functionality into the plugin.
 - [Flaticon](https://www.flaticon.com) Bot icons created by Freepik, User icons created by kmg design.
 
-## Support
-
-For support, please contact federicopepedev@gmail.com.

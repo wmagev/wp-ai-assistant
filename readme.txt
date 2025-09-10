@@ -1,9 +1,9 @@
 === AI Assistant: GPT ChatBot ===
-Contributors: federicopepedev
+Contributors: wmagev
 Tags: AI, chat, AI chatbot, assistant, OpenAI
 Requires at least: 6.4
-Tested up to: 6.8.1
-Stable tag: 1.0.7
+Tested up to: 6.8.2
+Stable tag: 1.0.8
 Requires PHP: 8.2
 License: GPL-3.0+
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -46,8 +46,7 @@ Upon setup, the AI chat feature will be available for visitor interaction.
 2. AI Assistant Settings
 2. AI Assistant Screenshot
 
-== Contribute to AI Assistant ==
-If you're interested in contributing to the AI Assistant plugin, please visit [AI Assistant GitHub repository](https://github.com/federicopepedev/wp-ai-assistant/)
+
 
 == Frequently Asked Questions ==
 
@@ -55,6 +54,9 @@ If you're interested in contributing to the AI Assistant plugin, please visit [A
 Visit [https://openai.com/](https://openai.com/), sign up or log in, navigate to the API section, and create a new API key.
 
 == Changelog ==
+
+= 1.0.8 =
+* Update packages.
 
 = 1.0.7 =
 * Update packages.
@@ -83,6 +85,9 @@ Visit [https://openai.com/](https://openai.com/), sign up or log in, navigate to
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.0.8 =
+* Update packages.
 
 = 1.0.7 =
 * Update packages.
